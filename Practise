@@ -1,0 +1,24 @@
+# Phone details
+phone_brand = "Redmi"
+model = "Note 12"
+price = 14000
+
+# Battery details
+battery_percentage = 85
+
+# Calling details
+calling = True
+
+print("Phone Details")
+print("Brand:", phone_brand)
+print("Model:", model)
+print("Price:", price)
+
+print("\nBattery Status")
+print("Battery:", battery_percentage, "%")
+
+print("\nCalling Status")
+if calling:
+    print("Phone is calling...")
+else:
+    print("No call in progress")
